@@ -1,2 +1,4 @@
 Score:0
-SimpleGoal:sleep,just simple rest,100,False
+SimpleGoal:SLEEPING,I have to rest for some time a day.,100,False
+EternalGoal:scriptures,2 scriptures a day,100
+ChecklistGoal:school assignment,everyday work on four assignments,300,2,300,0
